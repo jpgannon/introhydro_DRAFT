@@ -117,3 +117,35 @@ em.auto{font:.8rem system-ui,sans-serif;color:var(--muted)}
 .tex-display .katex-display{margin:0}
 .katex{font-size:1.08em}
 .tex-bad{color:#a00;font:.85em ui-monospace,Menlo,monospace}
+
+/* water-cycle map */
+.chapter:has(#wc-svg){max-width:1240px}
+.wc-intro{max-width:46em}
+.wc-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:14px 0}
+.wc-chips{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 480px}
+.chip{border:1.5px solid var(--c,#667);background:#fff;color:#223;border-radius:14px;padding:3px 10px;font:inherit;font-size:.78rem;cursor:pointer}
+.chip b{color:var(--c,#334)}
+.chip.on{background:var(--c,#334);color:#fff}.chip.on b{color:#fff}
+.chip[data-f=all]{--c:#334}
+.wc-search{display:flex;flex-direction:column;font-size:.78rem;gap:2px}
+.wc-search input{font:inherit;font-size:.9rem;padding:5px 9px;border:1px solid #9aa7b3;border-radius:6px;min-width:260px}
+.wc-scroll{overflow-x:auto;border:1px solid #c9d2da;border-radius:8px;background:#fff}
+.wc-stage{position:relative;min-width:900px}
+#wc-svg{display:block;width:100%;height:auto;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#wc-svg a.hs{cursor:pointer;transition:opacity .15s}
+#wc-svg a.hs:hover .pbg,#wc-svg a.hs:focus .pbg{fill:#fff7d6;stroke-width:3}
+#wc-svg a.hs.dim{opacity:.16}
+#wc-svg a.hs.hit .pbg{fill:#fff3a8}
+#wc-svg a.hs:focus{outline:none}
+#wc-tip{position:absolute;width:260px;background:#1f2d3a;color:#fff;border-radius:6px;padding:8px 10px;font-size:.8rem;line-height:1.35;pointer-events:none;z-index:5;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+#wc-tip b{display:block;font-size:.88rem}#wc-tip span{display:block;opacity:.75;font-size:.72rem}#wc-tip p{margin:4px 0 0}
+.wc-index{columns:2 340px;column-gap:28px}
+.wc-ch{break-inside:avoid;margin-bottom:14px}
+.wc-ch h3{font-size:1rem;border-bottom:2px solid;padding-bottom:3px;margin:0 0 6px}
+.wc-ch h3 span{color:#fff;border-radius:4px;padding:0 6px;margin-right:4px;font-size:.85rem}
+.wc-ch ul{list-style:none;margin:0;padding:0}.wc-ch li{margin:0 0 6px;font-size:.88rem}
+.wc-d{color:#4a5560}.wc-s{display:block;font-size:.72rem;color:#7a8791}
+
+body[data-ch=watercycle] .layout{max-width:none}
+body[data-ch=watercycle] #content{max-width:none}
+.wc-stage{min-width:760px!important}
