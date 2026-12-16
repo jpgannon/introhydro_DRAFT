@@ -64,6 +64,7 @@
       ev.preventDefault();
       if(sha256(S+document.getElementById("pw").value)===H){
         store();document.documentElement.classList.remove("locked");g.remove();carry();
+        var hh=location.hash;if(hh&&hh.indexOf("#k=")!==0){var el=document.getElementById(decodeURIComponent(hh.slice(1)));if(el){var go=function(){el.scrollIntoView()};go();setTimeout(go,60);setTimeout(go,500);}}
       }else{document.getElementById("gerr").textContent="Incorrect password.";}
     });
   });

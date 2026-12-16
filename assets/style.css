@@ -149,3 +149,46 @@ em.auto{font:.8rem system-ui,sans-serif;color:var(--muted)}
 body[data-ch=watercycle] .layout{max-width:none}
 body[data-ch=watercycle] #content{max-width:none}
 .wc-stage{min-width:760px!important}
+
+#wc-svg.dots a.hs.ondot .pl,#wc-svg.dots .lead{display:none}
+#wc-svg:not(.dots) a.hs.ondot .dt{display:none}
+#wc-svg a.hs:hover .dbg,#wc-svg a.hs:focus .dbg{stroke:#ffd54a;stroke-width:3.5}
+#wc-svg a.hs.hit .dbg{stroke:#ffd54a;stroke-width:4}
+.chip.tgl{--c:#334;margin-bottom:2px}
+
+#wc-svg:not(.dots) a.hs.ondot .dt{display:none}
+#wc-svg.dots .an,#wc-svg.dots .lead{display:none}
+#wc-svg .ld.on{stroke-width:3;opacity:1}
+#wc-svg.dots .ld{display:none}
+#wc-svg a.hs:hover .ld,#wc-svg a.hs:focus .ld{stroke-width:3;opacity:1}
+
+.wc-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 8px}
+.wc-tab{font:inherit;font-size:.9rem;font-weight:600;border:1.5px solid #4a5a6a;background:#fff;color:#223;border-radius:6px;padding:6px 12px;cursor:pointer}
+.wc-tab.on{background:#223a52;color:#fff;border-color:#223a52}
+.wc-blurb{margin:.3rem 0 .6rem;color:#3c4a57}
+.wc-pane[hidden]{display:none}
+.wc-svg{display:block;width:100%;height:auto;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.wc-svg a.hs{cursor:pointer;transition:opacity .15s}
+.wc-svg a.hs:hover .pbg,.wc-svg a.hs:focus .pbg{fill:#fff7d6;stroke-width:3}
+.wc-svg a.hs.dim{opacity:.16}.wc-svg a.hs.hit .pbg{fill:#fff3a8}.wc-svg a.hs.hit .dbg{stroke:#ffd54a;stroke-width:4}
+.wc-svg a.hs:hover .dbg,.wc-svg a.hs:focus .dbg{stroke:#ffd54a;stroke-width:3.5}
+.wc-svg a.hs:focus{outline:none}
+.wc-svg .ld.on{stroke-width:3.2;opacity:1}
+.wc-tip{position:absolute;width:260px;background:#1f2d3a;color:#fff;border-radius:6px;padding:8px 10px;font-size:.8rem;line-height:1.35;pointer-events:none;z-index:5;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+.wc-tip b{display:block;font-size:.88rem}.wc-tip span{display:block;opacity:.75;font-size:.72rem}.wc-tip p{margin:4px 0 0}
+.wc-tools{margin:14px 0}.tool{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #9aa7b3;border-radius:14px;padding:2px 10px 2px 3px;margin:3px 4px 3px 0;text-decoration:none;color:#223;font-size:.85rem}
+.tool b{color:#fff;border-radius:10px;padding:0 7px;font-size:.78rem}
+.wc-stage{min-width:640px!important}
+
+.reg .rr{opacity:0;pointer-events:none;transition:opacity .15s}
+.reg{cursor:pointer}.reg:hover .rr,.reg:focus .rr{opacity:1}
+.reg:hover .rb,.reg:focus .rb{fill:#2f5f8f}.reg:focus{outline:none}
+
+/* section links */
+.chapter h2,.chapter h3,.chapter h4,.chapter h5,.chapter h6{scroll-margin-top:4.5rem}
+.hl{margin-left:.45em;font-weight:400;font-size:.8em;text-decoration:none;color:#8a96a3;opacity:0;transition:opacity .12s}
+.chapter :is(h2,h3,h4,h5,h6):hover .hl,.hl:focus{opacity:1}
+.hl:hover{color:#223a52}
+@media (hover:none){.hl{opacity:.55}}
+.hl-toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#1f2d3a;color:#fff;padding:7px 14px;border-radius:6px;font:.85rem system-ui,sans-serif;opacity:0;pointer-events:none;transition:opacity .2s;z-index:3000}
+.hl-toast.on{opacity:1}
